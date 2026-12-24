@@ -1,4 +1,4 @@
-# An-lise_Simples_de_Dados_Filmes
+# Analise_Simples_de_Dados_Filmes
 Trabalho final de introdução a programação para análise de dados
 Trabalho final da disciplina de Introdução à programação para ciência de dados
  - Aluno: Marcos Domingos
